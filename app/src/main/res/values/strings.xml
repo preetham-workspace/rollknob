@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">RollKnob</string>
+    <string name="accessibility_service_label">RollKnob Auto-Scroll</string>
+    <string name="accessibility_service_description">Performs smooth up or down scrolling gestures when you tap the floating RollKnob. RollKnob does not read, store, or share any content from your screen.</string>
+
+    <string name="notification_channel_name">RollKnob Overlay</string>
+    <string name="notification_channel_description">Keeps the floating scroll knob responsive on your display.</string>
+    <string name="notification_title">RollKnob is active</string>
+    <string name="notification_text">Tap the knob to scroll, hold to move, double-tap for menu.</string>
+    <string name="notification_action_stop">Hide Knob</string>
+
+    <string name="cd_floating_knob">Floating scroll knob</string>
+    <string name="cd_scroll_down">Scroll down</string>
+    <string name="cd_scroll_up">Scroll up</string>
+    <string name="cd_cycle_speed">Cycle scroll speed</string>
+    <string name="cd_open_settings">Open RollKnob settings</string>
+    <string name="cd_close_menu">Close knob menu</string>
+    <string name="cd_preview_knob">Interactive preview knob</string>
+    <string name="cd_color_swatch">Select knob color</string>
+    <string name="cd_knob_status_scrolling">Scrolling</string>
+    <string name="cd_knob_status_idle">Ready</string>
+    <string name="cd_back">Navigate back</string>
+</resources>

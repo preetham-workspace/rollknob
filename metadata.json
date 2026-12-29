@@ -1,0 +1,6 @@
+{
+  "name": "RollKnob",
+  "description": "A customizable floating display knob that auto-scrolls any screen with one tap, drags smoothly anywhere, and expands into a quick action menu on double-tap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
